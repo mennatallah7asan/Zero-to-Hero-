@@ -40,5 +40,3 @@ Edit cut, mix dialogue, SFX, and subtle score.
 Color grade, add closing cards/credits, and export final master.1
 
  Instructor : John Yossef 
-هىقباتستنسيبلتن==
-ئZ
